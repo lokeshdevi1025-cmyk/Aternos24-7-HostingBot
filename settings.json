@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": NIGHTMAREVILLAGE.aternos.me:44770
+    "ip": NIGHTMAREVILLAGE.aternos.me
     "port":  44770
     "version": "",
     "try-creative": false
